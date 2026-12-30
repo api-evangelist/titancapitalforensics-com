@@ -1,4 +1,4 @@
-# TITAN Statutory Gate
+# TITAN Capital Forensics
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,133 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TITAN Statutory Gate is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://titancapitalforensics.com/
+TITAN Capital Forensics LLC (Albuquerque, New Mexico, USA) publishes self-service statutory compliance and forensic audit software that runs deterministic calculation engines client-side in the browser, covering US, EU, GCC and OECD regimes such as IRC 179D energy deductions, customs duty drawback, EU CBAM/EUDR, UAE QFZP and Pillar Two, with Ed25519-sealed audit certificates. It also publishes the TITAN Statutory Gate MCP server, a stateless diagnostic applicability and schema gate for US, EU and UAE statutory filings, listed in the MCP Registry.
+
+**Areas:** Company · Compliance · Tax · Forensic Accounting · Audit · Regulatory · Customs · Carbon · MCP
+
+## TITAN Capital Forensics on APIs.io
+
+Everything profiled for TITAN Capital Forensics is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/titancapitalforensics-com/](https://apis.io/providers/titancapitalforensics-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [TITAN Statutory Gate MCP Server](https://apis.io/apis/titancapitalforensics-com/titan-statutory-gate/) — Stateless, unauthenticated MCP server (com.titancapitalforensics/statutory-gate, streamable-http) exposing five deterministic statutory applicability and…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [Titancapitalforensics Com Check Cbp Drawback Eligibility Input](https://apis.io/schemas/titancapitalforensics-com/titancapitalforensics-com-check-cbp-drawback-eligibility-input/)
+- [Titancapitalforensics Com Check Eu Cbam Eudr Mandate Input](https://apis.io/schemas/titancapitalforensics-com/titancapitalforensics-com-check-eu-cbam-eudr-mandate-input/)
+- [Titancapitalforensics Com Check Irs 179D Cmmc Readiness Input](https://apis.io/schemas/titancapitalforensics-com/titancapitalforensics-com-check-irs-179d-cmmc-readiness-input/)
+- [Titancapitalforensics Com Check Uae Qfzp Gdpr Trigger Input](https://apis.io/schemas/titancapitalforensics-com/titancapitalforensics-com-check-uae-qfzp-gdpr-trigger-input/)
+- [Titancapitalforensics Com Verify Titan Ed25519 Workpaper Hash Input](https://apis.io/schemas/titancapitalforensics-com/titancapitalforensics-com-verify-titan-ed25519-workpaper-hash-input/)
+
+#### Examples (1)
+
+Example requests and responses.
+
+- [TITAN Capital Forensics Mcp Tools List](https://apis.io/examples/titancapitalforensics-com/titancapitalforensics-com-mcp-tools-list/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TITAN Capital Forensics Authentication](https://apis.io/security/titancapitalforensics-com/titancapitalforensics-com-authentication/)
+- [TITAN Capital Forensics Domain Security](https://apis.io/security/titancapitalforensics-com/titancapitalforensics-com-domain-security/)
+- [TITAN Capital Forensics Vulnerability Disclosure](https://apis.io/security/titancapitalforensics-com/titancapitalforensics-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [TITAN Capital Forensics Plans Pricing](https://apis.io/plans/titancapitalforensics-com/titancapitalforensics-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [TITAN Capital Forensics Rate Limits](https://apis.io/rate-limits/titancapitalforensics-com/titancapitalforensics-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://titancapitalforensics.com/)
+- [Security](https://github.com/titan-capital-forensics/.github/blob/main/SECURITY.md)
+- [Terms of service](https://titancapitalforensics.com/terms/)
+- [Privacy policy](https://titancapitalforensics.com/privacy/)
+- [GitHub](https://github.com/titan-capital-forensics)
+
+## API Evangelist rating
+
+**Kin Score 30.3** — thin · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 31.9 |
+| Access clarity | 40.0 |
+
+**Agent readiness 17.1** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | full |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 28.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/titancapitalforensics-com/](https://apis.io/providers/titancapitalforensics-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TITAN Capital Forensics: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/titancapitalforensics-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
